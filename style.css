@@ -1,0 +1,479 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 72px 14px 40px;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+  background-color: #00a6e9;
+  color: #222222;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 左上追従：ましまろロゴ */
+.sticky-logo {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  background-color: #ffffff;
+  border: 2.5px solid #222222;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: transform 0.1s ease;
+}
+
+.sticky-logo:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 2px 0 rgba(0, 68, 102, 0.35);
+}
+
+.sticky-logo-img {
+  width: auto;
+  height: 32px;
+}
+
+/* 右上追従：Instagramアイコン */
+.sticky-insta {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 50;
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #222222;
+  background-color: #ffffff;
+  border: 2.5px solid #222222;
+  border-radius: 14px;
+  box-shadow: 3px 4px 0 rgba(0, 68, 102, 0.35);
+  text-decoration: none;
+  transition: transform 0.1s ease;
+}
+
+.sticky-insta:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 2px 0 rgba(0, 68, 102, 0.35);
+}
+
+.insta-icon {
+  width: 25px;
+  height: 25px;
+}
+
+.wrapper {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* ヘッダー */
+.hero {
+  text-align: center;
+  padding: 4px 4px 18px;
+}
+
+.title-logo-wrap {
+  margin: 0 0 14px;
+}
+
+.title-logo {
+  width: 310px;
+  margin: 0 auto;
+}
+
+/* 背景なし・ホワイト文字・中央揃え */
+.lead {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* 見出しバナー */
+.midashi-section {
+  margin: 8px 0 22px;
+}
+
+.midashi-banner {
+  width: 86%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+/* 先生＋吹き出しリスト */
+.voice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.voice-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* 左側：先生写真＆名前 */
+.teacher-col {
+  flex-shrink: 0;
+  width: 96px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.teacher-photo {
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 6px;
+  object-fit: contain;
+}
+
+.teacher-name-en {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.teacher-name-jp {
+  margin: 2px 0 0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* 右側：吹き出し（シャドウなし） */
+.speech-bubble {
+  position: relative;
+  flex: 1;
+  max-width: 316px;
+  min-width: 0;
+  background-color: #ffffff;
+  border: 2.5px solid #222222;
+  border-radius: 20px;
+  padding: 12px 12px 12px 14px;
+}
+
+.speech-bubble::before {
+  content: "";
+  position: absolute;
+  top: 28px;
+  left: -14px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 9px 14px 9px 0;
+  border-color: transparent #222222 transparent transparent;
+}
+
+.speech-bubble::after {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: -10px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 7px 11px 7px 0;
+  border-color: transparent #ffffff transparent transparent;
+}
+
+.bubble-inner {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2px;
+}
+
+.bubble-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.bubble-top {
+  margin-bottom: 6px;
+}
+
+.flag-badge {
+  height: 26px;
+  width: auto;
+}
+
+.phrase-foreign {
+  margin: 2px 0 2px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #222222;
+  word-break: break-word;
+}
+
+.phrase-kana {
+  margin: 0 0 4px;
+  font-size: 0.82rem;
+  color: #555555;
+}
+
+.phrase-meaning {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #222222;
+}
+
+/* ボイスボタン */
+.voice-btn {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border-radius: 50%;
+  background-color: #44af35;
+  color: #ffffff;
+  border: 2.5px solid #222222;
+  box-shadow: 2px 3px 0 #222222;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+.voice-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 1px 0 #222222;
+}
+
+.voice-btn.is-playing {
+  background-color: #138a03;
+  box-shadow: 2px 3px 0 #222222;
+}
+
+.voice-icon {
+  width: 34px;
+  height: 34px;
+}
+
+/* 最下部：公式Instagramボタン・横線・©クレジット */
+.site-footer {
+  margin-top: 34px;
+  text-align: center;
+}
+
+.sns-callout {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.insta-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 230px;
+  padding: 12px 22px;
+  text-decoration: none;
+  color: #222222;
+  background-color: #ffffff;
+  border: 2.5px solid #222222;
+  border-radius: 16px;
+  box-shadow: 4px 5px 0 rgba(0, 68, 102, 0.35);
+  transition: transform 0.1s ease;
+}
+
+.insta-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 3px 0 rgba(0, 68, 102, 0.35);
+}
+
+.insta-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.insta-handle {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #444444;
+}
+
+.footer-divider {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.65);
+  margin: 28px 0 14px;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* =========================================
+   タブレット向け調整（画面幅 601px 以上）
+   ========================================= */
+@media (min-width: 601px) {
+  body {
+    padding: 88px 24px 48px;
+  }
+
+  .sticky-logo {
+    top: 18px;
+    left: 20px;
+    padding: 8px 16px;
+  }
+
+  .sticky-logo-img {
+    height: 38px;
+  }
+
+  .sticky-insta {
+    top: 18px;
+    right: 20px;
+    width: 56px;
+    height: 56px;
+  }
+
+  .insta-icon {
+    width: 29px;
+    height: 29px;
+  }
+
+  .wrapper {
+    max-width: 660px;
+  }
+
+  .title-logo {
+    width: 380px;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+
+  .midashi-banner {
+    width: 72%;
+    max-width: 460px;
+  }
+
+  .voice-list {
+    gap: 28px;
+  }
+
+  .voice-row {
+    gap: 20px;
+    align-items: center;
+  }
+
+  .teacher-col {
+    width: 116px;
+  }
+
+  .teacher-photo {
+    width: 108px;
+    height: 108px;
+  }
+
+  .teacher-name-en {
+    font-size: 1.05rem;
+  }
+
+  .teacher-name-jp {
+    font-size: 0.8rem;
+  }
+
+  .speech-bubble {
+    max-width: 460px;
+    padding: 18px 20px;
+  }
+
+  .speech-bubble::before {
+    top: 36px;
+  }
+
+  .speech-bubble::after {
+    top: 38px;
+  }
+
+  .bubble-inner {
+    gap: 12px;
+  }
+
+  .phrase-foreign {
+    font-size: 1.38rem;
+  }
+
+  .phrase-meaning {
+    font-size: 1rem;
+  }
+
+  .voice-btn {
+    width: 66px;
+    height: 66px;
+  }
+
+  .voice-icon {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+/* =========================================
+   小さめスマホ向け調整（画面幅 400px 以下）
+   ========================================= */
+@media (max-width: 400px) {
+  .teacher-col {
+    width: 82px;
+  }
+
+  .teacher-photo {
+    width: 78px;
+    height: 78px;
+  }
+
+  .speech-bubble {
+    max-width: 256px;
+    padding: 10px 10px 10px 12px;
+  }
+
+  .voice-btn {
+    width: 54px;
+    height: 54px;
+  }
+
+  .voice-icon {
+    width: 30px;
+    height: 30px;
+  }
+}

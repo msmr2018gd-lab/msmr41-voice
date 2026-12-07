@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ましまろ41号 | せかいの「すき」って、どんなかたち？</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 左上追従：ましまろロゴ -->
+  <a class="sticky-logo" href="#top" aria-label="ましまろ トップへ">
+    <img class="sticky-logo-img" src="images/logo-mashimaro.png" alt="ましまろ" />
+  </a>
+
+  <!-- 右上追従：公式Instagramアイコン -->
+  <a
+    class="sticky-insta"
+    href="https://www.instagram.com/npo_msmrproject/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="公式 Instagram (@npo_msmrproject) を開く"
+  >
+    <svg class="insta-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.2" />
+      <circle cx="17.5" cy="6.5" r="1.3" fill="currentColor" />
+    </svg>
+  </a>
+
+  <div id="top" class="wrapper">
+    <!-- ヘッダー -->
+    <header class="hero">
+      <h1 class="title-logo-wrap">
+        <img class="title-logo" src="images/title-logo.png" alt="せかいの「すき」って、どんなかたち？" />
+      </h1>
+      <p class="lead">ましまろ41号紙面とあわせてお楽しみいただける音声です。<br />再生ボタンを押して、先生といっしょに声に出してみよう♪</p>
+    </header>
+
+    <!-- 見出しバナー -->
+    <section class="midashi-section" aria-label="きいて つたわる、すきのきもち!">
+      <img class="midashi-banner" src="images/midashi.png" alt="きく Listen きいて つたわる、すきのきもち!" />
+    </section>
+
+    <!-- 先生＋吹き出しリスト -->
+    <section class="voice-list" aria-label="せかいのすき">
+      <!-- 1人目：Tomas / スロバキア -->
+      <article class="voice-row">
+        <div class="teacher-col">
+          <img class="teacher-photo" src="images/teacher-tomas.png" alt="Tomas（トーマス先生）" />
+          <p class="teacher-name-en">Tomas</p>
+          <p class="teacher-name-jp">(トーマス先生)</p>
+        </div>
+
+        <div class="speech-bubble">
+          <div class="bubble-inner">
+            <div class="bubble-text">
+              <div class="bubble-top">
+                <img class="flag-badge" src="images/flag-slovakia.png" alt="スロバキア" />
+              </div>
+              <p class="phrase-foreign">Milujem ťa</p>
+              <p class="phrase-kana">(ミルエム・チャ)</p>
+              <p class="phrase-meaning">日本語: あいしてる</p>
+            </div>
+
+            <button
+              class="voice-btn"
+              type="button"
+              data-audio="audio-slovakia"
+              aria-label="スロバキアの音声をきく"
+            >
+              <svg class="voice-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5z" fill="currentColor" />
+                <path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+          <audio id="audio-slovakia" preload="metadata" src="audio/slovakia.mp3"></audio>
+        </div>
+      </article>
+
+      <!-- 2人目：Erika / メキシコ -->
+      <article class="voice-row">
+        <div class="teacher-col">
+          <img class="teacher-photo" src="images/teacher-erika.png" alt="Erika（エリカ先生）" />
+          <p class="teacher-name-en">Erika</p>
+          <p class="teacher-name-jp">(エリカ先生)</p>
+        </div>
+
+        <div class="speech-bubble">
+          <div class="bubble-inner">
+            <div class="bubble-text">
+              <div class="bubble-top">
+                <img class="flag-badge" src="images/flag-mexico.png" alt="メキシコ" />
+              </div>
+              <p class="phrase-foreign">I love you.</p>
+              <p class="phrase-kana">(アイラブユー)</p>
+              <p class="phrase-meaning">日本語: あいしてる</p>
+            </div>
+
+            <button
+              class="voice-btn"
+              type="button"
+              data-audio="audio-mexico"
+              aria-label="メキシコの音声をきく"
+            >
+              <svg class="voice-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5z" fill="currentColor" />
+                <path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+          <audio id="audio-mexico" preload="metadata" src="audio/mexico.mp3"></audio>
+        </div>
+      </article>
+
+      <!-- 3人目：Liza / フィリピン -->
+      <article class="voice-row">
+        <div class="teacher-col">
+          <img class="teacher-photo" src="images/teacher-liza.png" alt="Liza（リザ先生）" />
+          <p class="teacher-name-en">Liza</p>
+          <p class="teacher-name-jp">(リザ先生)</p>
+        </div>
+
+        <div class="speech-bubble">
+          <div class="bubble-inner">
+            <div class="bubble-text">
+              <div class="bubble-top">
+                <img class="flag-badge" src="images/flag-philippines.png" alt="フィリピン" />
+              </div>
+              <p class="phrase-foreign">Sweetie~♡</p>
+              <p class="phrase-kana">(スウィーティー)</p>
+              <p class="phrase-meaning">日本語: かわい子ちゃん（こどもに対して）</p>
+            </div>
+
+            <button
+              class="voice-btn"
+              type="button"
+              data-audio="audio-philippines"
+              aria-label="フィリピンの音声をきく"
+            >
+              <svg class="voice-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5z" fill="currentColor" />
+                <path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+          <audio id="audio-philippines" preload="metadata" src="audio/philippines.mp3"></audio>
+        </div>
+      </article>
+    </section>
+
+    <!-- 公式Instagram導線＆クレジット -->
+    <footer class="site-footer">
+      <p class="sns-callout">＼ ここからましまろの活動を見る! ／</p>
+      <a
+        class="insta-btn"
+        href="https://www.instagram.com/npo_msmrproject/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="insta-title">公式 Instagram</span>
+        <span class="insta-handle">@npo_msmrproject</span>
+      </a>
+
+      <hr class="footer-divider" />
+      <p class="copyright">© NPOましまろプロジェクト</p>
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll(".voice-btn");
+    const audios = document.querySelectorAll("audio");
+
+    function resetButton(btn) {
+      btn.classList.remove("is-playing");
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const targetId = btn.dataset.audio;
+        const targetAudio = document.getElementById(targetId);
+
+        audios.forEach((audio) => {
+          if (audio !== targetAudio) {
+            audio.pause();
+            audio.currentTime = 0;
+          }
+        });
+        buttons.forEach((otherBtn) => {
+          if (otherBtn !== btn) {
+            resetButton(otherBtn);
+          }
+        });
+
+        if (targetAudio.paused) {
+          try {
+            await targetAudio.play();
+            btn.classList.add("is-playing");
+          } catch (err) {
+            console.error("再生エラー:", targetAudio.src, err);
+            alert("音声を再生できませんでした。ファイル名やMP3形式を確認してください。");
+            resetButton(btn);
+          }
+        } else {
+          targetAudio.pause();
+          targetAudio.currentTime = 0;
+          resetButton(btn);
+        }
+      });
+    });
+
+    audios.forEach((audio) => {
+      audio.addEventListener("error", () => {
+        console.error("音声読み込みエラー:", audio.src, audio.error);
+      });
+
+      audio.addEventListener("ended", () => {
+        const btn = document.querySelector(`.voice-btn[data-audio="${audio.id}"]`);
+        if (btn) {
+          resetButton(btn);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
